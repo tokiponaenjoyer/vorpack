@@ -1,0 +1,191 @@
+type = customizablemenus
+
+de.keksuccino.drippyloadingscreen.customization.DrippyOverlayScreen {
+}
+
+net.minecraft.client.gui.screens.TitleScreen {
+}
+
+net.minecraft.client.gui.screens.multiplayer.JoinMultiplayerScreen {
+}
+
+net.minecraft.client.gui.screens.options.OptionsScreen {
+}
+
+net.minecraft.client.gui.screens.options.SkinCustomizationScreen {
+}
+
+net.litetex.capes.menu.provider.ProviderMenuScreen {
+}
+
+net.minecraft.client.gui.screens.ConfirmLinkScreen {
+}
+
+me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen {
+}
+
+net.minecraft.client.gui.screens.options.SoundOptionsScreen {
+}
+
+net.minecraft.client.gui.screens.options.OnlineOptionsScreen {
+}
+
+net.minecraft.client.gui.screens.PrivacyConfirmLinkScreen {
+}
+
+net.minecraft.client.gui.screens.options.controls.ControlsScreen {
+}
+
+net.minecraft.client.gui.screens.options.ChatOptionsScreen {
+}
+
+net.minecraft.client.gui.screens.options.AccessibilityOptionsScreen {
+}
+
+net.minecraft.client.gui.screens.CreditsAndAttributionScreen {
+}
+
+net.minecraft.client.gui.screens.WinScreen {
+}
+
+net.minecraft.client.gui.screens.packs.PackSelectionScreen {
+}
+
+com.mojang.realmsclient.RealmsMainScreen {
+}
+
+net.minecraft.client.gui.screens.DisconnectedScreen {
+}
+
+net.minecraft.client.gui.screens.ConnectScreen {
+}
+
+com.terraformersmc.modmenu.gui.ModsScreen {
+}
+
+dev.tr7zw.trender.gui.client.AbstractConfigScreen$1 {
+}
+
+com.thecsdev.commonmc.api.client.gui.screen.TScreenWrapper {
+}
+
+dev.isxander.yacl3.gui.YACLScreen {
+}
+
+me.shedaniel.clothconfig2.gui.GlobalizedClothConfigScreen {
+}
+
+com.koteinik.chunksfadein.gui.SettingsScreen {
+}
+
+dev.terminalmc.chatnotify.gui.screen.RootScreen {
+}
+
+com.ezzenix.chatanimation.lib.config.ConfigScreen {
+}
+
+io.github.thebossmagnus.mods.config_manager.common.screen.Gui {
+}
+
+me.pepperbell.continuity.client.config.ContinuityConfigScreen {
+}
+
+dev.isxander.controlify.gui.screen.ControlifySettingsScreen {
+}
+
+traben.entity_texture_features.config.screens.ETFConfigScreenMain {
+}
+
+traben.tconfig.gui.TConfigScreenList {
+}
+
+traben.entity_texture_features.config.screens.ETFConfigScreenWarnings {
+}
+
+com.moulberry.lattice.LatticeConfigScreen {
+}
+
+net.irisshaders.iris.gui.screen.ShaderPackScreen {
+}
+
+dev.lambdaurora.lambdynlights.gui.SettingsScreen {
+}
+
+jerozgen.languagereload.config.ConfigScreen {
+}
+
+fi.dy.masa.litematica.gui.GuiConfigs {
+}
+
+fi.dy.masa.malilib.MaLiLibConfigGui {
+}
+
+fi.dy.masa.minihud.gui.GuiConfigs {
+}
+
+com.terraformersmc.modmenu.gui.ModMenuOptionsScreen {
+}
+
+ca.fxco.moreculling.config.cloth.MoreCullingClothConfigScreen {
+}
+
+yalter.mousetweaks.ConfigScreen {
+}
+
+fuzs.puzzleslib.fabric.impl.client.config.FabricConfigurationScreen$CustomConfigurationSectionScreen {
+}
+
+me.fzzyhmstrs.fzzy_config.screen.internal.ConfigScreen {
+}
+
+net.neoforged.neoforge.client.gui.ConfigurationScreen$ConfigurationSectionScreen {
+}
+
+org.redlance.dima_dencep.mods.rrls.screens.ConfigurationSectionScreenProxy {
+}
+
+dev.jfronny.libjf.config.impl.ui.tiny.presets.PresetsScreen {
+}
+
+dev.jfronny.libjf.config.impl.ui.tiny.TinyConfigScreen {
+}
+
+me.chrr.tapestry.config.gui.TapestryConfigScreen {
+}
+
+io.github.smajloslovakian.smoothscroll.menu.SmoothScrollConfigScreen {
+}
+
+me.shedaniel.clothconfig2.gui.ClothConfigScreen {
+}
+
+fi.dy.masa.tweakeroo.gui.GuiConfigs {
+}
+
+net.minecraft.client.gui.screens.ManageServerScreen {
+}
+
+net.minecraft.client.gui.screens.DirectJoinServerScreen {
+}
+
+com.moulberry.flashback.screen.select_replay.SelectReplayScreen {
+}
+
+net.minecraft.client.gui.screens.options.LanguageSelectScreen {
+}
+
+com.thecsdev.betterstats.api.client.gui.screen.BetterStatsScreenWrapper {
+}
+
+net.minecraft.client.gui.screens.PauseScreen {
+}
+
+net.minecraft.client.gui.screens.LevelLoadingScreen {
+}
+
+net.minecraft.client.gui.screens.GenericMessageScreen {
+}
+
+net.minecraft.client.gui.screens.ProgressScreen {
+}
+

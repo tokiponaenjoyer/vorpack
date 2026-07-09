@@ -1,0 +1,33 @@
+{
+  "disabled": false,
+  "volume": 70,
+  "runningVolumeIncrease": 0,
+  "clientPlayerVolume": 100,
+  "otherPlayerVolume": 100,
+  "hostileEntitiesVolume": 100,
+  "passiveEntitiesVolume": 100,
+  "wetSoundsVolume": 100,
+  "foliageSoundsVolume": 100,
+  "maxSteppingEntities": 50,
+  "multiplayer": true,
+  "global": true,
+  "footwear": true,
+  "visualiser": false,
+  "exclusive": false,
+  "stance": "NONE",
+  "targetEntities": "ALL",
+  "ignoredEntityTypes": [
+    {
+      "namespace": "minecraft",
+      "path": "ghast"
+    },
+    {
+      "namespace": "minecraft",
+      "path": "happy_ghast"
+    },
+    {
+      "namespace": "minecraft",
+      "path": "phantom"
+    }
+  ]
+}
